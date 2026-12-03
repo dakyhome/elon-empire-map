@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "private_b": 60,
   "pledged_tsla_m": 236,
   "restricted_tsla_m": 286,
-  "networth": "$872B",
+  "networth": "$877B",
   "tickers": {
-    "TSLA": 424.46,
-    "SPCX": 138.82
+    "TSLA": 424.59,
+    "SPCX": 139.62
   },
-  "close_date": "2026-12-02"
+  "close_date": "2026-12-03"
 }
