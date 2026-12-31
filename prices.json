@@ -3,10 +3,10 @@
   "private_b": 60,
   "pledged_tsla_m": 236,
   "restricted_tsla_m": 286,
-  "networth": "$954B",
+  "networth": "$935B",
   "tickers": {
     "TSLA": 387.54,
-    "SPCX": 154.5
+    "SPCX": 151.0
   },
   "close_date": "2026-12-30"
 }
